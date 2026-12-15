@@ -3,7 +3,7 @@ layout: page
 title: Projects
 permalink: /projects/
 description: Selected research projects, from my current neuroimaging work at MGH to my PhD and side projects.
-nav: true
+nav: false
 nav_order: 2
 display_categories: [Current Research, PhD Research, Other Projects]
 horizontal: false
