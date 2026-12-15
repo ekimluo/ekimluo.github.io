@@ -8,11 +8,11 @@ middle_name:
 last_name: Luo
 email:
 description: > # the ">" symbol means to ignore newlines until "footer_text:"
-  Translational neuroscientist and postdoctoral research fellow at the Martinos Center for Biomedical Imaging, Massachusetts General Hospital and Harvard Medical School.
+  Neuroscientist investigating why pain persists. Postdoctoral research fellow at the Martinos Center for Biomedical Imaging, MGH / Harvard Medical School.
 footer_text: >
   Powered by <a href="https://jekyllrb.com/" target="_blank">Jekyll</a> with <a href="https://github.com/alshedivat/al-folio">al-folio</a> theme.
   Hosted by <a href="https://pages.github.com/" target="_blank">GitHub Pages</a>.
-keywords: translational neuroscience, neuroinflammation, chronic pain, TSPO PET/MR, neuroimaging, clinical research, data science # add your own keywords or leave empty
+keywords: neuroscience, chronic pain, neuroinflammation, PET/MR imaging, pain research # add your own keywords or leave empty
 lang: en # the language of your site (for example: en, fr, cn, ru, etc.)
 icon: 🧠 # the emoji used as the favicon (alternatively, provide image name in /assets/img/)
 
