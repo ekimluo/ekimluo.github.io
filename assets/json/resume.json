@@ -1,12 +1,12 @@
 {
   "basics": {
     "name": "Ekim Luo, PhD",
-    "label": "Translational Neuroscientist",
+    "label": "Neuroscientist",
     "image": "",
     "email": "",
     "phone": "",
     "url": "https://ekimluo.github.io/",
-    "summary": "Translational neuroscientist specializing in neuroimmunology and CNS clinical research. Lead imaging analyst on NIH-funded patient studies quantifying neuroinflammation by TSPO PET/MR across four chronic pain cohorts, and Principal Investigator on a funded mechanism-of-action study in fibromyalgia.",
+    "summary": "Neuroscientist investigating the role of neuroinflammation in chronic pain, using PET/MR imaging in clinical cohorts. Principal Investigator on a David Borsook Prize–funded total-body PET/CT study of Emotional Awareness and Expression Therapy in fibromyalgia.",
     "location": {
       "address": "",
       "postalCode": "",
@@ -36,11 +36,11 @@
       "endDate": "",
       "summary": "Pain and Neuroinflammation Laboratory (PI: Prof. Marco L. Loggia).",
       "highlights": [
-        "Imaging analyst across four patient cohorts (chronic low back pain, knee osteoarthritis, HIV-related neuropathic pain, fibromyalgia), quantifying neuroinflammation by TSPO PET/MR in 100+ participants; responsible for imaging data review, quality control, and endpoint derivation.",
+        "Use TSPO PET/MR imaging to examine neuroinflammation across four patient cohorts (chronic low back pain, knee osteoarthritis, HIV-associated neuropathic pain, fibromyalgia) with 100+ participants, including imaging data review, quality control, and endpoint derivation.",
         "Principal Investigator, David Borsook Prize (2026–27): designed and won funding for a total-body PET/CT study of the anti-inflammatory mechanism of action of Emotional Awareness and Expression Therapy in fibromyalgia.",
         "Designed and deployed an end-to-end total-body PET/CT processing pipeline (FreeSurfer, CT-based whole-body segmentation, SynthSeg/SynthSR pseudo-MR generation).",
         "First-author analyses establishing neuroinflammation as a mediator between trauma history, sleep dysfunction, and pain widespreadness, presented at USASP, Society for Neuroscience, and the MIT Medical Imaging Initiative Symposium.",
-        "Collaborates with clinical research coordinators, PET physicists, and clinicians to move multi-site studies from protocol through analysis and publication."
+        "Work closely with clinical research coordinators, PET physicists, and clinicians on multi-site studies, from protocol through analysis and publication."
       ]
     },
     {
