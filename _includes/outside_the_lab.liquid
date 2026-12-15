@@ -1,0 +1,19 @@
+<h2>outside the lab</h2>
+
+<p>When I'm not analyzing brain scans, I'm usually cooking. My specialty is thirty-minute, one-pot meals that taste good and actually contain vegetables. I share my home with three cats: Hilda, a tuxedo cat, and Tetley and Pippa, two tabby littermates I fostered and couldn't give up.</p>
+
+<div class="row mt-3">
+  <div class="col-sm mt-3 mt-md-0">
+    {% include figure.liquid loading="lazy" path="assets/img/cats_tetley_pippa.jpg" title="Tetley and Pippa" class="img-fluid rounded z-depth-1" zoomable=true %}
+  </div>
+  <div class="col-sm mt-3 mt-md-0">
+    {% include figure.liquid loading="lazy" path="assets/img/cat_hilda.jpg" title="Hilda" class="img-fluid rounded z-depth-1" zoomable=true %}
+  </div>
+  <div class="col-sm mt-3 mt-md-0">
+    {% include figure.liquid loading="lazy" path="assets/img/baking_cinnamon_rolls.jpg" title="Cinnamon rolls" class="img-fluid rounded z-depth-1" zoomable=true %}
+  </div>
+</div>
+<div class="caption">Tetley and Pippa, Hilda, and my latest batch of cinnamon rolls.</div>
+
+{% assign p = site.data.personal %}
+<p class="text-muted mt-3">Last updated {{ p.last_updated }}. Current favorite thing to bake: {{ p.current_bake }}. Favorite book of the past six months: <em>{{ p.favorite_book.title }}</em> by {{ p.favorite_book.author }}, with <em>{{ p.runner_up_book.title }}</em> by {{ p.runner_up_book.author }} a close second.</p>
