@@ -2,7 +2,7 @@
 layout: about
 title: About
 permalink: /
-subtitle: Translational neuroscientist | Postdoctoral Research Fellow, Martinos Center for Biomedical Imaging, MGH / Harvard Medical School
+subtitle: Neuroscientist · Postdoctoral Research Fellow, Martinos Center for Biomedical Imaging, MGH / Harvard Medical School
 
 profile:
   align: right
@@ -18,10 +18,8 @@ social: true # includes social icons at the bottom of the page
 outside_the_lab: true # shows _includes/outside_the_lab.liquid below the publications
 ---
 
-I am a translational neuroscientist who studies how the brain and the immune system shape chronic pain. I am a Postdoctoral Research Fellow in the Pain and Neuroinflammation Laboratory at the A.A. Martinos Center for Biomedical Imaging, Massachusetts General Hospital and Harvard Medical School.
+I'm a neuroscientist who studies why pain sometimes persists.
 
-**What I work on now.** I am the imaging analyst on NIH-funded patient studies that use TSPO PET/MR to measure neuroinflammation in four chronic pain populations: chronic low back pain, knee osteoarthritis, HIV-related neuropathic pain, and fibromyalgia. I review and quality-control imaging data, derive study endpoints, and turn imaging findings into candidate biomarkers. My first-author work shows that neuroinflammation links trauma history and poor sleep to more widespread pain. As Principal Investigator on a David Borsook Prize award (2026–27), I am leading a total-body PET/CT study of how Emotional Awareness and Expression Therapy reduces inflammation in fibromyalgia.
+Right now, I am a postdoctoral research fellow in the Pain and Neuroinflammation Laboratory at the A.A. Martinos Center for Biomedical Imaging, Massachusetts General Hospital and Harvard Medical School. I use PET/MR imaging to examine signs of inflammation in the brain across several chronic pain conditions, including chronic low back pain, knee osteoarthritis, HIV-associated neuropathic pain, and fibromyalgia. My recent work explores how adverse experiences, such as trauma and disrupted sleep, relate to neuroinflammation and to how widely pain spreads across the body. With support from the David Borsook Prize, I am also leading a total-body PET/CT study that tests whether Emotional Awareness and Expression Therapy relieves fibromyalgia in part by reducing inflammation.
 
-**How I got here.** I earned my PhD in Experimental Psychology at the University of Cambridge in 2024, where I used behavioral tasks and EEG to study how social power shapes empathy for pain. While there, I taught graduate courses in Python, R, statistics, and UNIX at the Bioinformatics Training Facility and advised researchers across the Department of Psychology on study design and statistics. I earned my BA in Psychology, summa cum laude, at the University of Southern California.
-
-**What I bring.** I bring hands-on experience running multi-site clinical studies under GCP, neuroimaging analysis (PET/MR, MRI, EEG), and statistical modeling in Python and R. I also enjoy explaining quantitative findings to clinical, technical, and general audiences. I am open to industry roles in translational and clinical neuroscience.
+My path to pain research began in psychology. During my PhD in Experimental Psychology at the University of Cambridge, I combined behavioral experiments and EEG to investigate how social power shapes empathy for other people's pain. Before that, I earned my BA in Psychology at the University of Southern California. From 2021 to 2024, I also taught graduate-level courses in Python, R, and statistics at Cambridge's Bioinformatics Training Facility and served as a statistics and methods consultant for the Department of Psychology.
